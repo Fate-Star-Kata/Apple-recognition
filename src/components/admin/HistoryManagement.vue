@@ -2,7 +2,7 @@
   <div>
     <h3 style="font-size:22px;font-weight:bold;margin-bottom:18px;">识别历史管理</h3>
     <div style="margin-bottom: 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;">
-      <input v-model="historyFilterDisease" placeholder="搜索病虫害名称" style="padding:6px 14px;width:200px;border-radius:6px;border:1px solid #e0e0e0;" />
+      <input v-model="historyFilterDisease" placeholder="搜索苹果名称" style="padding:6px 14px;width:200px;border-radius:6px;border:1px solid #e0e0e0;" />
       <span style="margin-left:8px;">最低置信度：</span>
       <input type="range" v-model.number="historyFilterConfidence" min="0" max="1" step="0.1" style="width:120px;" />
       <span style="width:40px;text-align:center;">{{ historyFilterConfidence }}</span>
@@ -15,7 +15,7 @@
         <tr>
           <th>ID</th>
           <th>用户</th>
-          <th>病虫害名称</th>
+          <th>苹果名称</th>
           <th>分类</th>
           <th>置信度</th>
           <th>识别时间</th>

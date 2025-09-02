@@ -85,7 +85,7 @@ export const recent = async (params: { limit?: number }) => {
   return res.data
 }
 
-// 病虫害分类相关接口
+// 苹果分类相关接口
 export const createCategory = async (data: CreateCategoryParams): Promise<categoriesRes> => {
   const res = await instance.post<categoriesRes>(url + 'categories/', data)
   return res.data
@@ -106,7 +106,7 @@ export const deleteCategory = async (categoryId: number) => {
   return res.data
 }
 
-// 病虫害信息相关接口
+// 苹果信息相关接口
 export const createDisease = async (data: CreateDiseaseParams) => {
   const formData = new FormData()
   Object.entries(data).forEach(([key, value]) => {

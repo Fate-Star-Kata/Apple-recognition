@@ -3,11 +3,11 @@
     <div class="footer-content">
       <div class="footer-section">
         <h2>关于系统</h2>
-        <p>基于ResNet深度学习模型的智能病虫害识别系统，为现代农业提供技术支持。</p>
+        <p>基于ResNet深度学习模型的智能苹果识别系统，为现代农业提供技术支持。</p>
       </div>
       <div class="footer-section">
         <h2>技术支持</h2>
-        <p>深度学习框架: PyTorch<br>模型架构: ResNet-50<br>数据集: 自建病虫害数据库</p>
+        <p>深度学习框架: PyTorch<br>模型架构: ResNet-50<br>数据集: 自建苹果数据库</p>
       </div>
       <div class="footer-section">
         <h2>联系我们</h2>
@@ -15,7 +15,7 @@
       </div>
     </div>
     <div class="footer-copyright">
-      © 2024 智能病虫害识别系统. 保留所有权利.
+      © 2024 智能苹果识别系统. 保留所有权利.
     </div>
   </div>
 </template>

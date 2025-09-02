@@ -2,7 +2,7 @@
   <div class="header_bar">
     <div class="header_left">
       <img class="logo" src="@/assets/images/logo/logo.png" alt="logo" />
-      <span class="title">智能病虫害识别系统</span>
+      <span class="title">智能苹果识别系统</span>
     </div>
     <div class="header_right">
       <template v-for="(item, idx) in navLinks" :key="item.path">
@@ -36,7 +36,7 @@ const hoverStates = ref([false, false, false, false, false])
 const navLinks = computed((): NavItem[] => [
   { path: '/', label: '首页', match: (path:string) => path === '/' },
   { path: '/history', label: '识别历史', match: (path:string) => path.startsWith('/history') },
-  { path: '/knowledge', label: '病虫害知识库', match: (path:string) => path.startsWith('/knowledge') },
+  { path: '/knowledge', label: '苹果知识库', match: (path:string) => path.startsWith('/knowledge') },
   { path: '/detect/imageDetection', label: '智能检测', match: (path:string) => path.startsWith('/detect') },
   {
     path:'/user',

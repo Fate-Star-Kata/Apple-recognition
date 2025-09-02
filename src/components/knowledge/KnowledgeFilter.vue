@@ -1,7 +1,7 @@
 <template>
   <div class="filter">
     <div class="search-bar">
-      <input class="search-input" v-model="search" placeholder="搜索病虫害名称、症状或防治方法..." />
+      <input class="search-input" v-model="search" placeholder="搜索苹果名称、症状或防治方法..." />
       <button class="search-btn" @click="handleSearch">
         <span class="icon-search">🔍</span> 搜索
       </button>

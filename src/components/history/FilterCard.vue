@@ -14,7 +14,7 @@
         <input type="date" v-model.lazy="filters.endDate" />
       </div>
       <div class="filter-item">
-        <label>病虫害类型</label>
+        <label>苹果类型</label>
         <div class="tags-input" ref="tagsInputRef" @click="focusInput" @focusin="showPreset = true" @focusout="onBlur">
           <span v-if="filters.type" class="tag">
             {{ filters.type }}

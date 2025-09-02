@@ -23,7 +23,7 @@
         <div class="stat-value">{{ systemStats.accuracy_rate ? (systemStats.accuracy_rate * 100).toFixed(1) + '%' : '0%' }}</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">病虫害类型</div>
+        <div class="stat-label">苹果类型</div>
         <div class="stat-value">{{ systemStats.disease_types || 0 }}</div>
       </div>
       <div class="stat-card">
@@ -142,7 +142,7 @@ const props = defineProps<Props>()
 const defaultChartOptions = {
   diseaseDistribution: {
     title: {
-      text: '病虫害分布',
+      text: '苹果分布',
       left: 'center'
     },
     tooltip: {
@@ -154,7 +154,7 @@ const defaultChartOptions = {
     },
     series: [
       {
-        name: '病虫害类型',
+        name: '苹果类型',
         type: 'pie',
         radius: '50%',
         data: [

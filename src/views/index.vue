@@ -30,7 +30,7 @@
         </RecordCard>
       </div>
     </div>
-    <RecordCard title="上传图片进行病虫害识别" icon="upload">
+    <RecordCard title="上传图片进行苹果识别" icon="upload">
       <div class="upload">
         <ReceiveFiles model="image" @file-selected="handleFileSelected" />
       </div>

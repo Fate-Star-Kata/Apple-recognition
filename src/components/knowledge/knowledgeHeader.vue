@@ -1,7 +1,7 @@
 <template>
   <div class="knowledge-header">
-    <div class="title">病虫害知识库</div>
-    <div class="subtitle">全面的农作物病虫害防治知识，助力现代农业发展</div>
+    <div class="title">苹果知识库</div>
+    <div class="subtitle">全面的农作物苹果防治知识，助力现代农业发展</div>
   </div>
 </template>
 

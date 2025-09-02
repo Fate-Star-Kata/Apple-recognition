@@ -1,15 +1,15 @@
 <template>
   <div>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;">
-      <h3 style="font-size:22px;font-weight:bold;">病虫害管理</h3>
-      <button @click="showAddDiseaseDialog = true" style="padding:8px 16px;background:#409eff;color:#fff;border:none;border-radius:4px;cursor:pointer;">添加病虫害</button>
+      <h3 style="font-size:22px;font-weight:bold;">苹果管理</h3>
+      <button @click="showAddDiseaseDialog = true" style="padding:8px 16px;background:#409eff;color:#fff;border:none;border-radius:4px;cursor:pointer;">添加苹果</button>
     </div>
     <div style="margin-bottom: 16px;display:flex;gap:16px;align-items:center;">
       <select v-model="diseaseFilterCategory" style="padding:6px 14px;width:150px;border-radius:6px;border:1px solid #e0e0e0;">
         <option value="">全部分类</option>
         <option v-for="category in categories" :key="category.id" :value="category.name">{{ category.name }}</option>
       </select>
-      <input v-model="diseaseFilter" placeholder="搜索病虫害名称" style="padding:6px 14px;width:200px;border-radius:6px;border:1px solid #e0e0e0;" />
+      <input v-model="diseaseFilter" placeholder="搜索苹果名称" style="padding:6px 14px;width:200px;border-radius:6px;border:1px solid #e0e0e0;" />
     </div>
     <table class="simple-table">
       <thead>
@@ -33,7 +33,7 @@
           <td>{{ disease.affected_crops }}</td>
           <td>
             <template v-if="disease.image">
-              <img :src="disease.image" alt="病虫害图片" style="width:40px;height:40px;object-fit:cover;border-radius:4px;cursor:pointer;" @click="previewImage(disease.image)" />
+              <img :src="disease.image" alt="苹果图片" style="width:40px;height:40px;object-fit:cover;border-radius:4px;cursor:pointer;" @click="previewImage(disease.image)" />
             </template>
             <template v-else>
               <span style="color:#999;font-size:12px;">无图片</span>
@@ -49,18 +49,18 @@
       </tbody>
     </table>
 
-    <!-- 添加病虫害对话框 -->
+    <!-- 添加苹果对话框 -->
     <div v-if="showAddDiseaseDialog">
       <div class="preview-dialog-mask" @click="showAddDiseaseDialog = false"></div>
       <div class="preview-dialog form-dialog">
         <div class="form-dialog-header">
-          <h3>添加新病虫害</h3>
+          <h3>添加新苹果</h3>
         </div>
         <div class="form-dialog-body">
           <div class="form-grid">
             <div class="form-field">
-              <label class="required">病虫害名称</label>
-              <input v-model="newDisease.name" class="form-input" placeholder="请输入病虫害名称" />
+              <label class="required">苹果名称</label>
+              <input v-model="newDisease.name" class="form-input" placeholder="请输入苹果名称" />
             </div>
             <div class="form-field">
               <label class="required">分类</label>
@@ -83,7 +83,7 @@
             </div>
             <div class="form-field full-width">
               <label>描述</label>
-              <textarea v-model="newDisease.description" class="form-textarea" placeholder="请输入病虫害描述"></textarea>
+              <textarea v-model="newDisease.description" class="form-textarea" placeholder="请输入苹果描述"></textarea>
             </div>
             <div class="form-field full-width">
               <label>症状</label>
@@ -177,7 +177,7 @@ const emit = defineEmits(['refresh-diseases', 'view-disease-detail', 'edit-disea
 const diseaseFilterCategory = ref('')
 const diseaseFilter = ref('')
 
-// 添加病虫害相关
+// 添加苹果相关
 const showAddDiseaseDialog = ref(false)
 const newDisease: NewDisease = reactive({
   name: '',
@@ -195,7 +195,7 @@ const newDisease: NewDisease = reactive({
 // 图片预览
 const previewImageUrl = ref('')
 
-// 筛选后的病虫害列表
+// 筛选后的苹果列表
 const filteredDiseases = computed(() => {
   let filtered = props.diseases
 
@@ -224,34 +224,34 @@ const previewImage = (imageUrl: string) => {
   previewImageUrl.value = imageUrl
 }
 
-// 查看病虫害详情
+// 查看苹果详情
 const viewDiseaseDetail = (diseaseId: number) => {
   emit('view-disease-detail', diseaseId)
 }
 
-// 编辑病虫害
+// 编辑苹果
 const editDiseaseHandler = (disease: Disease) => {
   emit('edit-disease', disease)
 }
 
-// 删除病虫害
+// 删除苹果
 const deleteDiseaseHandler = async (diseaseId: number) => {
-  if (confirm('确定要删除这个病虫害吗？')) {
+  if (confirm('确定要删除这个苹果吗？')) {
     try {
       await deleteDisease(diseaseId)
-      ElMessage.success('病虫害删除成功')
+      ElMessage.success('苹果删除成功')
       emit('refresh-diseases')
     } catch (error) {
-      console.error('删除病虫害失败:', error)
-      ElMessage.error('删除病虫害失败')
+      console.error('删除苹果失败:', error)
+      ElMessage.error('删除苹果失败')
     }
   }
 }
 
-// 提交添加病虫害
+// 提交添加苹果
 const submitAddDisease = async () => {
   if (!newDisease.name.trim()) {
-    ElMessage.warning('请输入病虫害名称')
+    ElMessage.warning('请输入苹果名称')
     return
   }
 
@@ -262,7 +262,7 @@ const submitAddDisease = async () => {
 
   try {
     await createDisease(newDisease)
-    ElMessage.success('病虫害添加成功')
+    ElMessage.success('苹果添加成功')
     showAddDiseaseDialog.value = false
     // 重置表单
     Object.assign(newDisease, {
@@ -279,8 +279,8 @@ const submitAddDisease = async () => {
     })
     emit('refresh-diseases')
   } catch (error) {
-    console.error('添加病虫害失败:', error)
-    ElMessage.error('添加病虫害失败')
+    console.error('添加苹果失败:', error)
+    ElMessage.error('添加苹果失败')
   }
 }
 </script>

@@ -3,7 +3,7 @@
 
   <div class="login-bg">
     <div class="login-card">
-      <div class="login_title">智能病虫害识别系统 - 注册</div>
+      <div class="login_title">智能苹果识别系统 - 注册</div>
       <form class="login-form" @submit.prevent="handleRegister">
         <div class="form-item">
           <input v-model="form.username" type="text" placeholder="用户名" class="login-input" />

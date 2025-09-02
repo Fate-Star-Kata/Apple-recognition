@@ -20,7 +20,7 @@
           :class="{ active: activeTab === 'disease' }"
           @click="setActiveTab('disease')"
         >
-          病虫害管理
+          苹果管理
         </button>
         <!-- <button
           :class="{ active: activeTab === 'record' }"

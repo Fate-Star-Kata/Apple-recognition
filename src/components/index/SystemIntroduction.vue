@@ -1,7 +1,7 @@
 <template>
   <div class="System_Introduction">
-    <h1 class="system-title">基于ResNet的智能病虫害识别系统</h1>
-    <p class="system-desc">利用深度学习技术，快速准确识别农作物病虫害，为农业生产提供智能化解决方案</p>
+    <h1 class="system-title">基于ResNet的智能苹果识别系统</h1>
+    <p class="system-desc">利用深度学习技术，快速准确识别农作物苹果，为农业生产提供智能化解决方案</p>
     <div class="system-stats">
       <div class="stat-item">
         <span class="stat-icon">🟩</span>
@@ -16,7 +16,7 @@
       <div class="stat-item">
         <span class="stat-icon">🐞</span>
         <span class="stat-value">120+</span>
-        <span class="stat-label">病虫害类型</span>
+        <span class="stat-label">苹果类型</span>
       </div>
     </div>
   </div>

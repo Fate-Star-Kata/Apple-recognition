@@ -1,0 +1,12 @@
+<template>
+  <svg :width="size" :height="size" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" :style="{display: 'inline-block'}">
+    <path d="M380.677 176.279l390.182 225.272c85.024 49.089 85.024 171.81 0 220.899L380.677 847.721c-85.024 49.089-191.304-12.272-191.304-110.449V286.728c0-98.177 106.28-159.538 191.304-110.449z" :fill="color" />
+  </svg>
+</template>
+<script setup lang="ts">
+import { defineProps } from 'vue'
+defineProps({
+  size: { type: [Number, String], default: 24 },
+  color: { type: String, default: '#FF7B15' }
+})
+</script>

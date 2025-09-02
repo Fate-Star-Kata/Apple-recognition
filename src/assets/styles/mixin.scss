@@ -1,0 +1,21 @@
+@mixin HideScrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: transparent;
+  }
+}
+
+@mixin layout {
+  @include HideScrollbar;
+  background: #f8f9fa;
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+}

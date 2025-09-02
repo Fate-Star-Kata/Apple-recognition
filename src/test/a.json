@@ -1,0 +1,67 @@
+{
+  "count": 6,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 6,
+      "name": "大豆根腐病",
+      "category_name": "真菌病害",
+      "image": null,
+      "description": "大豆根腐病主要危害大豆根部，影响植株正常生长发育。",
+      "affected_crops": "大豆",
+      "severity_level_display": "中等",
+      "created_at": "2025-08-11T14:18:49.169126"
+    },
+    {
+      "id": 5,
+      "name": "棉花枯萎病",
+      "category_name": "真菌病害",
+      "image": null,
+      "description": "棉花枯萎病是棉花的重要土传病害，造成植株萎蔫死亡。",
+      "affected_crops": "棉花",
+      "severity_level_display": "严重",
+      "created_at": "2025-08-11T14:18:49.166126"
+    },
+    {
+      "id": 4,
+      "name": "番茄晚疫病",
+      "category_name": "真菌病害",
+      "image": null,
+      "description": "番茄晚疫病是番茄的毁灭性病害，传播迅速，危害严重。",
+      "affected_crops": "番茄、马铃薯",
+      "severity_level_display": "严重",
+      "created_at": "2025-08-11T14:18:49.162121"
+    },
+    {
+      "id": 3,
+      "name": "水稻稻瘟病",
+      "category_name": "真菌病害",
+      "image": null,
+      "description": "水稻稻瘟病是水稻的主要病害，分为叶瘟、节瘟、穗瘟等类型。",
+      "affected_crops": "水稻",
+      "severity_level_display": "严重",
+      "created_at": "2025-08-11T14:18:49.159122"
+    },
+    {
+      "id": 2,
+      "name": "小麦锈病",
+      "category_name": "真菌病害",
+      "image": null,
+      "description": "小麦锈病是小麦的重要病害之一，可造成严重减产。",
+      "affected_crops": "小麦",
+      "severity_level_display": "严重",
+      "created_at": "2025-08-11T14:18:49.156122"
+    },
+    {
+      "id": 1,
+      "name": "玉米叶斑病",
+      "category_name": "真菌病害",
+      "image": null,
+      "description": "玉米叶斑病是一种常见的真菌性病害，主要危害玉米叶片。",
+      "affected_crops": "玉米",
+      "severity_level_display": "中等",
+      "created_at": "2025-08-11T14:18:49.152124"
+    }
+  ]
+}
